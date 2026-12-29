@@ -1,6 +1,6 @@
 # cattodoggo
 
-A small, soft clay animal on your screen that follows your pointer. There are eleven of them, and all are free.
+All 11 are up for adoption, and all are free: they live on your screen and run after your pointer.
 
 **Get it at [cattodoggo.livapp.online](https://cattodoggo.livapp.online).** The site also shows how to open it the first time.
 
